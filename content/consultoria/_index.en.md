@@ -11,7 +11,7 @@ author = 'Ariadna'
 The following are the professional services I offer as a linguist to both
 businesses and individuals:
 
-- **Language advisory & consulting:** As your language expert consultant, I
+- **Language advisory & consulting**: As your language expert consultant, I
   offer you and your team services such as advice and technical knowledge about
   language or a language in particular (and its culture), analysis for
   specialized industries, proposals for the creation of style guides/books,
@@ -19,11 +19,11 @@ businesses and individuals:
   R&D), creation and review of specialized terminology and semantic/knowledge
   graphs (e.g., ontologies), fieldwork and expert analysis for projects in the
   Social Sciences and the Humanities, etc.
-- **Proofreading & editing:** I conduct proofreading for a variety of works:
+- **Proofreading & editing**: I conduct proofreading for a variety of works:
   fiction, non-fiction, reports, technical manuals, etc.
-- **Translation:** I offer translations within Spanish, English, and Catalan
+- **Translation**: I offer translations within Spanish, English, and Catalan
   language pairs, with other Western languages as a possibility (depending on
-  the material). _Certified/sworn translations are not available._
+  the material). _Certified/sworn translations are not available_.
 
 In every project I make sure to go the extra mile, beyond _just_ submitting a
 final result to my clients. I believe in making you part of the process, with
