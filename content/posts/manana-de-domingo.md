@@ -41,14 +41,14 @@ pudo ver como los rayos del sol dieron de lleno en los párpados de la otra muje
 y cómo la molestia comenzaba a despertarla, de un modo confuso que incluyó un
 amago de estiramiento de brazos sin completar.
 
---Buen día, princesa, ¿qué hora es? --preguntó Lucía, sin incorporarse--. ¿Qué
-haces despierta? ¿No tienes sueño?
+---Buen día, princesa, ¿qué hora es? ---preguntó Lucía, sin incorporarse---.
+¿Qué haces despierta? ¿No tienes sueño?
 
 Los ojos verdes de Lucía brillaban con un color de miel por el impacto del
 sol... Su boca gruesa... ¡Qué hermosa! Esos labios, besarlos, qué placer
 inmenso... Sintió ganas, como de un hambre repentino, pero se contuvo.
 
---Vaya noche, ¿no? --continuó diciendo.
+---Vaya noche, ¿no? ---continuó diciendo.
 
 María asintió. De repente se sintió asustada al recordar la noche. Habían pasado
 cosas... Ella, que se había sentido segura y llena de energía, había echado a
@@ -62,7 +62,7 @@ devolviendo todo y más... Al final, todo esto acabó en una huida sigilosa entr
 risas para volver a casa... para que, luego... bueno, acabaran acaloradamente
 enredadas del modo más profundo posible. Y ahora, esta mañana, ahí las dos.
 
---¿Todo bien? --dijo Lucía, extendiendo la mano a lo que dejaba desnudo de su
+---¿Todo bien? ---dijo Lucía, extendiendo la mano a lo que dejaba desnudo de su
 muslo el pantaloncillo de pijama de María.
 
 María no le contestó. Su mente estaba recordando que, después de todo aquello,
@@ -91,7 +91,7 @@ del vestido que había elegido muy a sabiendas para la ocasión.
 ¿Se resistiría María? Entonces, con el corazón lleno de calidez, le dijo lo
 mismo que, hace muchos años atrás, le dijo una amante a ella:
 
---Siéntete orgullosa.
+---Siéntete orgullosa.
 
 Ahí refugiada en el pecho de Lucía, María se quedó atrapada en los latidos del
 corazón de ella. Quiso entender lo que le había acabado de decir Lucía, pero no

@@ -7,7 +7,7 @@ tags = ["cuento corto"]
 
 Sin cuidado ninguno, la gata corrió a toda velocidad desde el pasillo para
 entrar en la habitación, sortear la silla de oficina que se interponía en su
-camino, saltar sobre la cama --perfectamente hecha-- y apostarse ante la
+camino, saltar sobre la cama ---perfectamente hecha--- y apostarse ante la
 ventana, poniéndose de pie con sus patas traseras sobre el radiador ubicado
 debajo. Era negra, pequeña, ágil y sus ojos verdes miraban fijamente al
 exterior, con vigilancia casi de búho.
@@ -38,33 +38,33 @@ prisas. Ella, en cambio, intensificó sus golpes contra el vidrio. Saltó él co
 una maniobra no muy agraciada para sentarse sobre el vierteaguas de la ventana
 y, mirando a la gata negra desde fuera, le preguntó:
 
---¿Qué te pasa hoy?
+---¿Qué te pasa hoy?
 
---¿¡Por qué nunca me haces caso!?
+---¿¡Por qué nunca me haces caso!?
 
---Ahora te estoy haciendo caso.
+---Ahora te estoy haciendo caso.
 
---¡Pero nunca lo haces!
+---¡Pero nunca lo haces!
 
-El gato decidió --como casi todos los días que pasaba esto-- que no iba a perder
-el tiempo intentando entender a su vecina. Se preguntó por qué le daba tantas
-oportunidades y no supo qué responder. Como el nuevo sitio que había encontrado,
-ahí sobre el vierteaguas, le permitía disfrutar del sol de un modo un poco menos
-directo, decidió quedarse un rato ahí. Se giró para quedar de espaldas a la
-ventana y, por tanto, a la insoportable de su vecina. Por su parte, ella se
-sentó sobre el radiador un momento, ya cansada de mantener aquella posición de
-pie únicamente sobre sus dos patas traseras. Dio una vuelta, rascó otra vez el
-vidrio desde aquella nueva posición y él le dirigió una mirada un tanto
-despectiva, ya harto.
+El gato decidió ---como casi todos los días que pasaba esto--- que no iba a
+perder el tiempo intentando entender a su vecina. Se preguntó por qué le daba
+tantas oportunidades y no supo qué responder. Como el nuevo sitio que había
+encontrado, ahí sobre el vierteaguas, le permitía disfrutar del sol de un modo
+un poco menos directo, decidió quedarse un rato ahí. Se giró para quedar de
+espaldas a la ventana y, por tanto, a la insoportable de su vecina. Por su
+parte, ella se sentó sobre el radiador un momento, ya cansada de mantener
+aquella posición de pie únicamente sobre sus dos patas traseras. Dio una vuelta,
+rascó otra vez el vidrio desde aquella nueva posición y él le dirigió una mirada
+un tanto despectiva, ya harto.
 
 Ella, por su parte, estaba harta también, pero de que él no quisiera nada con
 ella. A ver, sí, la última vez que jugaron en el patio ella quiso perseguirlo a
-toda velocidad, él se asustó tanto que se escondió dentro de su casa --la de la
-esquina opuesta-- y, desde entonces, este no quiso saber nada más de ella.
+toda velocidad, él se asustó tanto que se escondió dentro de su casa ---la de la
+esquina opuesta--- y, desde entonces, este no quiso saber nada más de ella.
 
---¡Si solo quiero volver a jugar contigo! --le dijo ella.
+---¡Si solo quiero volver a jugar contigo! ---le dijo ella.
 
---Pesada que eres... --contestó él.
+---Pesada que eres... ---contestó él.
 
 Y el gato blanco se largó. Entre enfadada y sobresaltada, la gata negra saltó de
 la cama, atravesó la habitación corriendo y se dirigió hacia el salón. Según
@@ -78,8 +78,8 @@ no al menos por ahora.
 
 Entonces, cansada, se subió a su torre enorme de madera, con muchos pisos, que
 tenía ella para dormir. Dicha torre se ubicaba a la derecha del ventanal del
-salón, justo en la esquina. Así, resoplando un poco --se le escapó un pequeño
-chillido--, subió al penúltimo nivel y se acurrucó en los brazos de su oso
+salón, justo en la esquina. Así, resoplando un poco ---se le escapó un pequeño
+chillido---, subió al penúltimo nivel y se acurrucó en los brazos de su oso
 gigante de peluche, donde solía dormir o, simplemente, pasar el día. Se hizo a
 sí misma una bola de pelo negro y, al cabo de unos minutos, se durmió.
 

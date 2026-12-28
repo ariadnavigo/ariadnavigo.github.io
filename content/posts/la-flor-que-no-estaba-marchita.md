@@ -12,10 +12,10 @@ mismas piezas de piedra centenaria, la muchacha caminaba con paso ligero,
 canturreando. De su brazo colgaba una cesta de mimbre llena de flores de todas
 las formas y de todos los colores.
 
---¡Tome una, doña Matilda! --dijo, entregándole una a una señora entrada en años
-que ponía a punto el escaparate de su verdulería.
+---¡Tome una, doña Matilda! ---dijo, entregándole una a una señora entrada en
+años que ponía a punto el escaparate de su verdulería.
 
---¡Gracias, bonita!
+---¡Gracias, bonita!
 
 La niña sonrió muy, muy feliz.
 
@@ -63,9 +63,9 @@ camisita tenía un agujero en el hombro, pequeño, pero ahí estaba. Llevaba una
 bufanda enorme para no tener frío, pero en el reflejo se dio cuenta de que se le
 había medio caído y no le tapaba mucho el cogote. Se la arregló con orgullo.
 
---Soy feúcha.
+---Soy feúcha.
 
---No, no lo eres. Eres muy bonita.
+---No, no lo eres. Eres muy bonita.
 
 Ese intercambio ocurrió la primera mañana que ella salió a repartir un par de
 flores. Nadie nunca supo por qué comenzó, pero aquella mañana hace mucho tiempo,
@@ -83,5 +83,5 @@ niña se giró sobre sus talones y dio los últimos pasos a casa, bamboleando la
 cesta vacía, que pivotaba de su codo derecho. En casa la esperaba una amiga, su
 hermana del alma.
 
---Soy muy bonita --se dijo, fantaseando con todas las flores que iba a poder dar
-con una bicicleta.
+---Soy muy bonita --se dijo, fantaseando con todas las flores que iba a poder
+dar con una bicicleta.

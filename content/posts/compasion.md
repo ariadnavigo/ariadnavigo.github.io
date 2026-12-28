@@ -153,10 +153,10 @@ con una sonrisa, cerré los ojos y pude oler el agua de rosas con el que me
 quizás me habían bañado con cariño hacía cinco mil años en tierras lejanas sin
 importarle a nadie que yo, en definitiva, era una contradicción hecha carne.
 
---No te lo crees. No te lo crees. No te lo crees --dijo una voz que creí
+---No te lo crees. No te lo crees. No te lo crees ---dijo una voz que creí
 reconocer, pero que no conocía, ni supe de dónde venía.
 
---¿Quién vive? --pregunté, sin obtener respuesta ni ver a nadie.
+---¿Quién vive? ---pregunté, sin obtener respuesta ni ver a nadie.
 
 Sin dudarlo, le di una señal al león de que avanzáramos por el pasillo que
 llevaba al trono. Esta vez me sentía fuerte y curiosa, quizás porque tenía cómo
@@ -184,7 +184,7 @@ negro que lo quema todo pudriéndolo. Era Ella, sí. La tenía delante de mí co
 quien se encuentra con una pared que se levanta de la tierra sin aviso ninguno.
 Su aliento era de violetas frías y sangre en llamas. Cerré los ojos. Noté cómo
 sus manos ardientes trepaban por mi cuello hasta atraparlo suavemente, habiendo
-iniciado --no sé cuándo-- su camino en mi clavícula. Fui sintiendo como si una
+iniciado ---no sé cuándo--- su camino en mi clavícula. Fui sintiendo como si una
 serpiente extrañamente cálida surgiera de su cuerpo y se enredara entre mis
 piernas... Mi alma comenzó a sentir que se caía por una bóveda a una poza
 gigante de brea, sin fondo. Creí que gritaría como siempre.
@@ -241,8 +241,8 @@ echarme de su "reino" a estas alturas, como si le molestase que yo siguiese
 allí, pero, a la vez, le entretuviese con cierta curiosidad ver qué haría yo
 inmediatamente.
 
-Por mi parte, yo no sabía qué hacer --el guion de piedra se había roto, como las
-tablas de Moisés-- y me quedé así, de pie en medio de ese lugar, mirando de
+Por mi parte, yo no sabía qué hacer ---el guion de piedra se había roto, como
+las tablas de Moisés--- y me quedé así, de pie en medio de ese lugar, mirando de
 frente a la muchacha de negro. Cuanto más la observaba, más sentía que mis ojos
 me escudriñaban a mí misma por entre las telas rojas de mi vestido. Me volteé a
 mirar al león, que estaba aún a mi lado, como para encontrar en su rostro una
@@ -251,7 +251,7 @@ el destello fugaz de una figura blanca, como de una mujer alada! Y me pareció
 escuchar que de él, aunque no moviese su hocico, surgía una voz suave, muy
 distinta a la que me había espantado en el camino al trono, que me decía:
 
---Ve y acércate a Ella. No es tu enemiga.
+---Ve y acércate a Ella. No es tu enemiga.
 
 ¿Esa mujer extraña, de negro, que parecía poco menos que un demonio o una
 vampiresa o ambas cosas, no era mi enemiga? ¿Que me acercase? Llené de dudas la
@@ -267,7 +267,7 @@ su alrededor, pero, al mismo tiempo, les otorgaba definición a todas las formas
 Eso sí, la belleza que exudaba toda ella en esa pose era aterradoramente
 atractiva y apabullante.
 
---¿Te acercarás? --dijo Ella, entonces, desde el trono--. Ahora bien, ¿te lo
+---¿Te acercarás? ---dijo Ella, entonces, desde el trono---. Ahora bien, ¿te lo
 crees? ¿Crees que tienes agallas para conocer la Verdad?
 
 Consideré que tenía que prepararme para una trampa y, recordando que la tenía,
@@ -281,26 +281,26 @@ desentrañar el final de esta historia. Comencé a caminar, con paso firme, pero
 con cautela, sin prisas y manteniendo un ritmo constante porque no quería
 llevarme ninguna sorpresa más. Quería tener margen de acción ante cualquier
 imprevisto. Seguramente era una idea muy inocente, dada mi absoluta ignorancia
-de las reglas de aquel mundo --si es que las tenía--, pero, de algún modo,
+de las reglas de aquel mundo ---si es que las tenía---, pero, de algún modo,
 pausar mis movimientos en vez de salir corriendo hacia mi objetivo me hacía
 sentir más confiada de que podía tener una oportunidad de salir ¿victoriosa?
---sin saber qué significaba en este caso una victoria-- de aquel trance.
+---sin saber qué significaba en este caso una victoria--- de aquel trance.
 
 Entonces, cuando había dado yo trece pasos, Ella alzó la voz con un tono casi
 marcial que erizó mi piel y, al mismo tiempo, me encendió gratamente la sangre.
 
---¿Quién eres? --dijo--. Responde.
+---¿Quién eres? ---dijo---. Responde.
 
 Dije mi nombre, dando otro paso. El león venía conmigo.
 
---No. ¿Quién eres? --volvió a preguntar Ella, inclinando su pecho hacia mí desde
-su asiento, mientras me señalaba con su mano izquierda.
+---No. ¿Quién eres? ---volvió a preguntar Ella, inclinando su pecho hacia mí
+desde su asiento, mientras me señalaba con su mano izquierda.
 
 Apreté la empuñadura de la daga con más fuerza. Volví a decir mi nombre.
 
---Entonces no sabes quién eres --contestó--. Vuelve por donde has venido.
+---Entonces no sabes quién eres ---contestó---. Vuelve por donde has venido.
 
---¿Y acaso quién sois vos, oh Magnífica, que osáis darme órdenes? --respondí,
+---¿Y acaso quién sois vos, oh Magnífica, que osáis darme órdenes? ---respondí,
 con el tono más burlón que se me había ocurrido.
 
 De hecho, al acabar de decir aquello me detuve pensando que había cometido un
@@ -316,19 +316,19 @@ mi desafío. Se estiró, luciendo sus axilas depiladas, levantando el pecho al
 cielo, y fijó su mirada en mí, posando el mentón sobre el dorso de su mano
 derecha.
 
---Entonces sí que tienes sangre en las venas --me replicó--, oh Usurpadora.
+---Entonces sí que tienes sangre en las venas ---me replicó---, oh Usurpadora.
 
 Su tono había adquirido una inflexión que no sabía definir si era de burla o de
 qué.
 
---¿Usurpadora? --pregunté, genuinamente confundida.
+---¿Usurpadora? ---pregunté, genuinamente confundida.
 
 Entrecerró los ojos y se lamió suavemente los labios. Algo en mí se revolvió
 como con asco y, a la vez, otra parte de mí quiso cogerla con mis manos por la
 cintura, girarla con la espalda hacia mí y bailar con Ella pegada una bachata
 mientras exploraba cada centímetro de su cuerpo sin que Ella pudiese rechistar.
 Me sacudí la cabeza. ¿Por qué, de repente, tenía esos pensamientos? No era yo
-precisamente una _cabeza sucia._ ¿Podía ser que fuera por influencia de estar en
+precisamente una _cabeza sucia_. ¿Podía ser que fuera por influencia de estar en
 presencia de Ella?
 
 El león me volvió a dar un golpecito, esta vez, en la pantorrilla. Se sintió
@@ -340,13 +340,13 @@ lento, como testigos de la escena.
 
 Decidí continuar burlándome de Ella.
 
---¿Por qué me llamáis "Usurpadora", oh Su Oscurísima? --pregunté--. ¡Si acaso
+---¿Por qué me llamáis "Usurpadora", oh Su Oscurísima? ---pregunté---. ¡Si acaso
 alguna de nosotras está sentada en un trono, sois vos y no yo! ¿A quién se lo
 usurpasteis?
 
---A nadie, querida. Me usurpaste la vida y me obligas a vivir sin alimento.
+---A nadie, querida. Me usurpaste la vida y me obligas a vivir sin alimento.
 
---Sois vos la que vive en este erial donde los frutos están secos, los árboles
+---Sois vos la que vive en este erial donde los frutos están secos, los árboles
 raquíticos y la vida pareciese haber fenecido siglos ha. Si muerta sois, también
 pues todo vuestro reino con vos, Su Augustísima.
 
@@ -366,28 +366,28 @@ la mano extendida, temblorosa, comenzó a bajar las gradas del estrado para
 llegar a mí, mientras que, con una voz forzadamente acaramelada, pero sin duda
 acusadora, me decía:
 
---Si eres tú la que no sabe ni quién eres. No sabes quién eres, ni sabes con
+---Si eres tú la que no sabe ni quién eres. No sabes quién eres, ni sabes con
 quién estás compartiendo cama en este preciso instante.
 
 Miró al león y lo señaló a él. Este pareció sonreírse. Me quedé extrañada. Ella
 continuó su discurso, ya casi en el último peldaño antes de tocar con sus
 tacones de aguja el suelo de piedra destrozado.
 
---Me ves y te doy asco. Crees que soy una prostituta o una demonio con hambre de
-devorarte a ti y a todas, que quiere consumir, consumir, consumir. No, aquí la
-consumida he sido yo y por ti, reputa Usurpadora Sin Nombre.
+---Me ves y te doy asco. Crees que soy una prostituta o una demonio con hambre
+de devorarte a ti y a todas, que quiere consumir, consumir, consumir. No, aquí
+la consumida he sido yo y por ti, reputa Usurpadora Sin Nombre.
 
 Me puse en guardia con la daga. No podía permitir que se acercara ni mucho menos
 que me insultara. Iba a tener que defenderme y, quizás, hasta ensartarle la hoja
 del modo más fatal que pudiera.
 
---¡Responde! --exclamó--. ¿¡Cuánto es uno más uno!?
+---¡Responde! ---exclamó---. ¿¡Cuánto es uno más uno!?
 
 Mi confusión se multiplicó aún más al escuchar esa pregunta. Le repliqué:
 
---¿Qué clase de pregunta es esa?
+---¿Qué clase de pregunta es esa?
 
---¡Responde! --gritó y su voz retumbó como cuando sí hay paredes.
+---¡Responde! ---gritó y su voz retumbó como cuando sí hay paredes.
 
 A su paso todo parecía oscurecerse en un rojo de sangre coagulada y
 putrefacción. Al ver su gesto, casi roto de ira y tristeza, como la tristeza que
@@ -395,11 +395,11 @@ veía yo normalmente en mi reflejo del espejo en los trances habituales, mi
 corazón dudó. Dudé si la solución era matarla. Miré de reojo al león y su
 expresión era como de "Responde a la pregunta, resuelve el misterio".
 
---Dos --respondí.
+---Dos ---respondí.
 
---¿Y dos es? --preguntó, ya a dos metros de mí.
+---¿Y dos es? ---preguntó, ya a dos metros de mí.
 
---¿Dos es dos?
+---¿Dos es dos?
 
 Escuché algo caer de alguno de los árboles que había dejado detrás en mi camino
 hasta allí. Seguramente había sido uno de los frutos podridos que se había
@@ -411,10 +411,10 @@ al principio y dignísima luego, ahora parecía estar al límite de esa compostu
 perfecta que mantenía en ese traje oscuro y esa sensualidad de orquídea
 venenosa:
 
---¿De verdad crees, Madre, que esto fue buena idea? Esta tarada no entiende
+---¿De verdad crees, Madre, que esto fue buena idea? Esta tarada no entiende
 nada. Encima viene armada con intención de empeorarlo todo matándome.
 
---No es su culpa --contestó el león, poniéndose entre Ella y yo.
+---No es su culpa ---contestó el león, poniéndose entre Ella y yo.
 
 ¿Madre? El león era macho. Tenía melena. Yo algo de documentales de animales
 había visto en mi vida. Además su voz era ronca, como debería ser la de un león
@@ -425,8 +425,8 @@ torno a mí en cualquier momento. Tomé aire y me recordé que no iba a distraer
 que venía aquí a resolver el misterio o a acabar con Ella para que no acabase
 conmigo, para acabar con mi tristeza, mis heridas y la soledad.
 
---Contesta --dijo Ella, claramente forzándose a recuperar la calma--. ¿Cuánto es
-uno más uno?
+---Contesta ---dijo Ella, claramente forzándose a recuperar la calma---. ¿Cuánto
+es uno más uno?
 
 Iba a volver a contestar "dos". Sin embargo, mi primera respuesta fue envainar
 la daga. El león me miró con aprobación y se apartó del medio. Por su parte,
@@ -434,18 +434,18 @@ Ella suspiró y recuperó ese aura más solemne y hasta su sonrisa juguetona. Se
 acercó un paso, pero yo retrocedí uno. En mi corazón comenzaba a surgir el deseo
 de confiar en Ella, pero aún no podía abrirle esa puerta, no de momento.
 
---No lo sé, pero creo que tiene que ver con nosotras dos, ¿no?
+---No lo sé, pero creo que tiene que ver con nosotras dos, ¿no?
 
 Ella sonrió y dio un paso hacia mí. No retrocedí.
 
---Por favor --le dije, dando un suspiro profundo que soltó toda la tensión de mi
-cuerpo--, dime quién eres. ¿Por qué te me apareces? ¿Qué es este sitio? ¿Qué
+---Por favor ---le dije, dando un suspiro profundo que soltó toda la tensión de
+mi cuerpo---, dime quién eres. ¿Por qué te me apareces? ¿Qué es este sitio? ¿Qué
 quieres? Y, bueno, ¿cómo es que te he hecho daño, si es verdad que te he chupado
 la vida?
 
 Y no sé por qué, agregué:
 
---Te prometo que no volveré a hacerte daño.
+---Te prometo que no volveré a hacerte daño.
 
 Creí que, por un instante, la niña era ella. En un pestañeo la vi de niña, sí,
 vestida de negro con un atuendo mucho más propio de una niña de unos seis años.
@@ -453,11 +453,11 @@ Aunque fuese solo por una milésima de segundo, verla pequeña, vulnerable y con
 aspecto inocente me infundió confianza en que era más probable que Ella no fuera
 mi enemiga, como había advertido aquella voz.
 
---Dos es cero --contestó Ella, dando un paso decidido hacia mí.
+---Dos es cero ---contestó Ella, dando un paso decidido hacia mí.
 
 No retrocedí.
 
---Dos es cero porque no se sostiene. Tres es todo --dije, recordando algo
+---Dos es cero porque no se sostiene. Tres es todo ---dije, recordando algo
 antiquísimo dictado por la sangre que corría por mis venas.
 
 Honestamente, lo que sucedió a continuación me hizo querer dar varios pasos
@@ -476,10 +476,10 @@ el de Ella, solo que mucho más terrenal y machacado, me costaba entendernos, a
 Ella y a mí, pero le había prometido no hacerle daño y sabía que desviar la
 mirada iba a significar matarla.
 
---Somos tres, porque somos uno más uno desde el punto de la fuente... --dije,
+---Somos tres, porque somos uno más uno desde el punto de la fuente... ---dije,
 torpemente como pude.
 
---Y reflejo del Inicio --acabó Ella.
+---Y reflejo del Inicio ---acabó Ella.
 
 Me abalancé sobre Ella y le di un abrazo, llorando. Nos dimos un beso, uno
 largo. Sus labios pintados de casi negro sabían a miel, a dulce y a vino. Le
@@ -500,8 +500,8 @@ una mínima brisa descubría mi entrepierna sin dificultad. Confundida, escuché
 una muchacha a mi lado gritarme por encima de los tambores ensordecedores y los
 vítores de la muchedumbre que por qué había dejado de bailar, que si era que
 estaba cansada, mientras me ofrecía una copa de bronce en cuyo interior había un
-vino que olía a toda clase de hierbas. Bebí unos sorbos --su sabor era extraño,
-pero agradable-- y me fijé en ella... Reconocí de inmediato que era una hermana
+vino que olía a toda clase de hierbas. Bebí unos sorbos ---su sabor era extraño,
+pero agradable--- y me fijé en ella... Reconocí de inmediato que era una hermana
 y reconocí que su atuendo era como el que yo llevaba. Era bellísima, de ojos
 esmeralda, labios gruesos y estaba brillante de sudor...
 
@@ -580,7 +580,7 @@ horarios no iba a ser _tan_ horrible.
 
 Me levanté lentamente de la cama y noté, de inmediato, un olor dulce cuyo origen
 yo no podía identificar. Era como si alguien hubiera entrado en mi habitación
-mientras yo estaba durmiendo la mona de mi llorera. Lulú --la gata-- dio un
+mientras yo estaba durmiendo la mona de mi llorera. Lulú ---la gata--- dio un
 maullido suave, como queriendo decirme algo, pero, obviamente, no iba a
 entenderla. Ignorando la sensación, decidí abrir las persianas y las ventanas
 para ventilar y para que entrase ese inesperado sol de invierno a mi habitación.
@@ -589,7 +589,7 @@ de agua fría sobre mi rostro acalorado. La luz del sol me cegó por un instante
 pero la agradecí, cómo la agradecí... Era como darse una inyección de vida.
 
 Ahí, inmóvil por unos instantes ante la ventana, mirando la calle vacía
---recordé que era domingo--, me acaricié suavemente los brazos y los noté
+---recordé que era domingo---, me acaricié suavemente los brazos y los noté
 extrañamente sedosos, como si mi piel hubiese sanado de las impurezas que se me
 estaban acumulando por el agobio estos últimos meses. Tampoco sentía el nudo que
 atoraba mi garganta, sino que sentía más bien una paz firme e, incluso, ganas de
@@ -598,7 +598,7 @@ me haga compañía". Me divirtió el eufemismo y, mientras escribía en mi móvi
 mensaje un poquito subido de tono a aquella muchacha, me gustó sentirme una
 completa sinvergüenza como hacía años que no. Si ella me odiaba por esto, me lo
 tenía merecido, pero no iba a deshonrar más mis ganas de una vida alegre, no,
-tenía que _alimentarlas._ Me sorprendió el verbo y me sorprendió el hambre que
+tenía que _alimentarlas_. Me sorprendió el verbo y me sorprendió el hambre que
 sentí de repente tanto en mi estómago como en mi alma. Sinceramente no me
 reconocía a mí misma, pero, a la vez, era como si hubiera desenjaulado a una
 parte de mí que, hasta ese momento, había tenido olvidada.
@@ -615,9 +615,9 @@ sobre el colchón. ¡Quién sabe! Lo que me gustaba era ver ese brillo pícaro e
 mirada y así me pasé unos minutos prácticamente admirando mi figura con un
 narcisismo que confieso que sí lo era, pero que no iba a dejar de lado después
 de tantos desencuentros con mi reflejo. Si hasta me hicieron gracia mis
-_particularidades._ Decidí que las iba a dejar como estaban.
+_particularidades_. Decidí que las iba a dejar como estaban.
 
---Todo bien y mejor que nunca --me dije.
+---Todo bien y mejor que nunca ---me dije.
 
 Entonces Lulú me golpeó con su cabecita en la pantorrilla. Iba a decirle que no
 molestara, pero, al ver que tenía algo en su boca, me agaché para ver de qué se

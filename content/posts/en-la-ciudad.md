@@ -6,7 +6,7 @@ tags = ['cuento corto', 'las diosas']
 +++
 
 Cruzó las piernas por debajo de la mesa y miró a su alrededor. Se había sentado
-en una de las mesas de la terraza --recién estrenada-- de una cafetería de
+en una de las mesas de la terraza ---recién estrenada--- de una cafetería de
 renombre que a ella le gustaba mucho en pleno centro de la ciudad, en la
 mismísima Plaza Mayor. Ya calentaba el sol primaveral, después de tantos meses
 de frío oscuro, pero ella insistía también a estas alturas del año en su
@@ -48,7 +48,7 @@ futura compra de un helado. El bebé estaba fuera del ángulo de visión de la
 muchacha, pero lo imaginó durmiendo completamente ignorante del discurrir de
 aquella pequeña escena; más importante era dormir para coger las fuerzas
 necesarias para toda una vida que tenía en el horizonte. Cruzaron delante de
-ella sin reparar en ella --y ella sí en ellos--. La madre estaba cansada y su
+ella sin reparar en ella ---y ella sí en ellos---. La madre estaba cansada y su
 cabellera que acostumbraba a teñir de rubio oscuro delataba raíces castañas de
 tantas semanas sin ir a la peluquería. El padre empujaba el cochecito con mirada
 preocupada.
@@ -59,7 +59,7 @@ virar en aquella callejuela.
 Se fijó en la terraza del bar que tenía delante. Estaba llena, a diferencia de
 la de la cafetería. Si en esta estaban solo ella y una pareja de jubilados que
 tomaban café con un bollo, en aquella, en cambio, no había una sola mesa libre.
-Cervezas, copas de _gin & tonic,_ vinos mayoritariamente blancos y rosados y
+Cervezas, copas de _gin & tonic_, vinos mayoritariamente blancos y rosados y
 tapas tradicionales y experimentales eran el material transportado por camareros
 sobrepasados que combinaban hospitalidad, logística y física aplicada en cada
 carrera. Los clientes eran, en gran medida, gente ya no tan joven que aún creían
@@ -96,7 +96,7 @@ final, una especie de altar o de trono de piedra que estaba deshecho. La niña
 indicó a Selena que se sentara sobre este, mientras un cuervo sobrevolaba la
 escena y gritaba:
 
---¡No te olvides! ¡No te olvides! ¡No te olvides!
+---¡No te olvides! ¡No te olvides! ¡No te olvides!
 
 Con lentitud, sin ningún miedo, la muchacha abrió sus ojos. Ahí seguía ella, en
 la ciudad. Ahí seguían los del bar. Los jubilados, en cambio, se habían
@@ -105,7 +105,7 @@ sentado en su lugar. El café seguía entre sus manos. La libreta seguía ahí,
 abierta, mecida por la brisa. Bebió otro sorbo y, entonces, sintió cómo una
 mano, como el sol de cálida, le acarició fugazmente la espalda.
 
---Gracias por esperarme --dijo la voz de la dueña de aquella mano.
+---Gracias por esperarme ---dijo la voz de la dueña de aquella mano.
 
 Babalón vestía una americana roja, bastante llamativa, sobre una blusa blanca
 escotada en pico y una falda negra que llevaba ajustada por un cinturón dorado.
@@ -116,22 +116,22 @@ paso saltarín que mecía su media melena, preguntó a Babalón qué quería, es
 respondió que un café con leche, por favor, y, con el mismo paso saltarín,
 volvió a la madriguera que era ese local ahí casi oculto para preparárselo.
 
---Te veía pensativa --dijo Babalón, cogiendo la mano de Selena y mirándola
-fijamente con sus ojos verdes--. ¿En qué pensabas?
+---Te veía pensativa ---dijo Babalón, cogiendo la mano de Selena y mirándola
+fijamente con sus ojos verdes---. ¿En qué pensabas?
 
 Selena contestó con un resumen de las imágenes que había visto unos instantes
 atrás. Sus labios gruesos mostraron una sonrisa amable mientras la escuchaba.
 Con el pulgar, acariciaba suavemente el dorso de la mano de Selena.
 
---Una visión interesante --contestó Babalón, al finalizar Selena su relato.
+---Una visión interesante ---contestó Babalón, al finalizar Selena su relato.
 
 En eso la camarera había vuelto con el café con leche para Babalón. El dibujo en
 este era un caballito de mar trazado con un detalle que sorprendió a ambas. Cada
 día se supera más, ¿no?
 
---¿Y cómo te fue esta mañana? --preguntó Selena.
+---¿Y cómo te fue esta mañana? ---preguntó Selena.
 
---Ah, nada fuera de lo habitual.
+---Ah, nada fuera de lo habitual.
 
 Babalón comenzó a contarle a Selena lo que había sido su mañana. Selena la
 miraba con el amor que le dirigía cada día cuando se despertaban en su cama y se
@@ -160,15 +160,16 @@ un primer beso tímido entre dos almas que estaban iniciando camino. Al verlo,
 Selena se acercó para darle un besito en la mejilla a Babalón, que contestó con
 otro en los labios finos pintados de carmín de Selena. Se rieron.
 
---Es una buena ciudad --dijo Babalón.
+---Es una buena ciudad ---dijo Babalón.
 
---Lo es --contestó Selena.
+---Lo es ---contestó Selena.
 
 Al cabo de una media hora, más o menos, se levantaron, pagaron los cafés
-llevando los restos dentro --a pesar de las quejas remolonas de la camarera y de
-la dueña--, felicitaron a la chica por su destreza con la leche cremada y, sin
-decirle nada de nada, con un chasquido de los dedos de Babalón y un murmuro en
-sumerio de Selena, cayó sobre ella una buena dosis de buena magia para su vida.
+llevando los restos dentro ---a pesar de las quejas remolonas de la camarera y
+de la dueña---, felicitaron a la chica por su destreza con la leche cremada y,
+sin decirle nada de nada, con un chasquido de los dedos de Babalón y un murmuro
+en sumerio de Selena, cayó sobre ella una buena dosis de buena magia para su
+vida.
 
 Así salieron las dos Diosas al calor de aquel mediodía, buscando ahora qué
 hacer, porque, la verdad, no tenían ganas de volver a su casa.
