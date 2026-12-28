@@ -39,10 +39,10 @@ brazos desnudos de su hermano tras morir su padre, sabía que ninguno de los
 espartanos era ni más fuerte ni más valiente que él. Su hermano tenía el honor y
 la piedad a los Dioses propios de los héroes de los antiguos poemas.
 
---¡Hermana, solo hablas así de un hombre: de mí! --le dijo, borracho, en un
+---¡Hermana, solo hablas así de un hombre: de mí! ---le dijo, borracho, en un
 banquete celebrado en la plaza del pueblo un par de años atrás.
 
---Hermano querido, ya sabes que mi corazón...
+---Hermano querido, ya sabes que mi corazón...
 
 Los ojos profundos de él --iguales a los de ella-- se encontraron. El resto del
 pueblo danzaba en torno a los fuegos, los platos se compartían, los músicos
@@ -51,9 +51,9 @@ los arcontes y los jóvenes correteaban haciéndose travesuras entre ellos. Nadi
 se percató o quiso percatarse de cómo abrazaba su brazo fuerte y cómo él, con
 una mueca, le arregló un mechón de su pelo diciéndole:
 
---Si tu corazón late por mujeres, ¡temo por que me robes mis conquistas!
+---Si tu corazón late por mujeres, ¡temo por que me robes mis conquistas!
 
---¡Hala, tonto! --le dijo, pegándole en el hombro.
+---¡Hala, tonto! ---le dijo, pegándole en el hombro.
 
 Se rieron. Ella bebió más vino. Ya estaba bastante borracha también, pero era
 noche de fiesta. Un compañero de armas que estaba al lado de ellos se rio
@@ -72,8 +72,8 @@ torpeza dibujar la clavícula de Eleutería.
 
 Durante años ver a Eleutería pasear por las callejuelas del pueblo era como
 presenciar a una musa a cuyo paso soltaba flores de su cesta, recitaba versos
-improvisados a los niños por la calle --a veces con moralejas para que se
-portaran bien-- y ayudaba a las ancianas con la colada. A veces se acercaba a
+improvisados a los niños por la calle ---a veces con moralejas para que se
+portaran bien--- y ayudaba a las ancianas con la colada. A veces se acercaba a
 las puertas de la Asamblea y, cuando esta acababa, murmuraba a los oídos de
 algunos de los varones ideas que luego ellos se atribuían como propias en la
 sesión siguiente. El filósofo adoraba pasar las tardes con ella para comentar
@@ -90,7 +90,7 @@ como "Las novias". Simplemente... un día... Febe confesó que hacía un tiempo 
 ya no sentía lo mismo que cuando se conocieron... Eleutería lloró. Había
 conquistado y seducido a muchas, pero nunca había querido a nadie como a Febe.
 Esta acabó embarcando hacia tierras lejanas, al parecer por mandato de su padre
---uno de los superiores del hermano de Eleutería--. De estos hechos ya habían
+---uno de los superiores del hermano de Eleutería---. De estos hechos ya habían
 pasado tres meses.
 
 Delante del mar, se sentía culpable. Recordó las noches incomprensibles de dolor
@@ -103,34 +103,34 @@ quería verse ni en el espejo. Dejó de arreglarse. Su caminar se volvió pesado
 oscuro. A su paso los vecinos sentían tristeza. Las ancianas la abrazaban y ella
 lloraba en sus pechos, pero no encontraba consuelo.
 
---Vas a enfermar así --escuchó que alguien le decía por las espaldas.
+---Vas a enfermar así ---escuchó que alguien le decía por las espaldas.
 
 Era su hermano.
 
---Arístides querido... qué haces aquí...
+---Arístides querido... qué haces aquí...
 
 Él no respondió. Simplemente la hundió entre su pecho enorme. Separándola, tras
 darle un beso en la frente y secarle las lágrimas, le dijo:
 
---Me enteré. Quería saber cómo estabas.
+---Me enteré. Quería saber cómo estabas.
 
---Espero que no hayas desertado del frente por mí. No quiero ver tu ejecución
+---Espero que no hayas desertado del frente por mí. No quiero ver tu ejecución
 pública.
 
 Se rieron. Se sentaron en el borde del risco. Él la abrigó con su capa de piel
 de oso. Olía al hierro oxidado de la sangre de la guerra.
 
---Hemos avanzado posiciones. Además, me han ascendido. Vi la oportunidad y volví
-en cuanto pude. Esta noche celebraremos, ya lo hemos decidido en la Asamblea
---dijo Arístides.
+---Hemos avanzado posiciones. Además, me han ascendido. Vi la oportunidad y
+volví en cuanto pude. Esta noche celebraremos, ya lo hemos decidido en la
+Asamblea ---dijo Arístides.
 
---No tengo ganas.
+---No tengo ganas.
 
---Oh, pero vas a venir.
+---Oh, pero vas a venir.
 
---Me siento triste, hermano.
+---Me siento triste, hermano.
 
---Los amores de verdad que se pierden duelen, hermana amada. Tú me lo dijiste
+---Los amores de verdad que se pierden duelen, hermana amada. Tú me lo dijiste
 cuando la guerra me separó de Diotima.
 
 Eleutería recordó aquellos meses. Diotima y Arístides estaban prometidos. Sin
@@ -152,10 +152,10 @@ como soldado y, luego, estratega, se vio reducido a un niño indefenso que solo
 deseaba escuchar la voz de su hermana, que lo reconfortaba y le recordaba sus
 hazañas tanto serias como mundanas día tras día... hasta que su ánimo mejoró.
 
---Creo que vas a tener que hacer lo mismo conmigo --le dijo ella--. Siento
+---Creo que vas a tener que hacer lo mismo conmigo ---le dijo ella---. Siento
 añoranza por quien fui... como te pasó a ti.
 
---Entonces, ¡ven a bailar, emborráchate, canta a los Dioses y enseña tus pechos
+---Entonces, ¡ven a bailar, emborráchate, canta a los Dioses y enseña tus pechos
 como bacante enloquecida si quieres esta noche! Esta noche es de fiesta, quiero
 que disfrutes y no que te quedes aquí melancólica mirando el mar.
 
@@ -166,28 +166,29 @@ observaba discretamente a su hermana desde el lado opuesto del banquete. En un
 comienzo se preocupó un poco al ver que ella parecía estar más dispuesta a
 ayudar a servir que de disfrutar del banquete.
 
---No dejas de mirar a tu hermana --le comentó uno de sus compañeros--. Espero
+---No dejas de mirar a tu hermana ---le comentó uno de sus compañeros---. Espero
 que el vino no te esté dando malas ideas, ¿eh? Es hermosa, la maldita sáfica...
 
 Arístides clavó su mirada en él.
 
---No vuelvas a insultar a mi hermana de ese modo. Estoy preocupado por ella.
+---No vuelvas a insultar a mi hermana de ese modo. Estoy preocupado por ella.
 
 Otro de sus compañeros, más mayor y menos borracho, dijo:
 
---Eros hiere todos los corazones. Sin embargo, también los acoge a todos, latan
+---Eros hiere todos los corazones. Sin embargo, también los acoge a todos, latan
 por quien latan.
 
---Sabias palabras, querido amigo --contestó Arístides, brindando con él--. Que
-los Dioses guarden tu mente y corazón.
+---Sabias palabras, querido amigo ---contestó Arístides, brindando con él---.
+Que los Dioses guarden tu mente y corazón.
 
 Al volver su mirada hacia su hermana, vio que se había transformado tan solo en
 una silueta detrás del fuego al centro del banquete. Entonces intuyó una figura
 de mujer que le acercaba una copa y, con chanza, la agarraba del brazo para
 bailar. Entonces Arístides suspiró tranquilo.
 
---Creo que esta noche Eros la ha bendecido --dijo y se reunió con más compañeros
-para celebrar las victorias y libar por los nombres de los valerosos caídos.
+---Creo que esta noche Eros la ha bendecido ---dijo y se reunió con más
+compañeros para celebrar las victorias y libar por los nombres de los valerosos
+caídos.
 
 ---
 
@@ -200,7 +201,7 @@ que recién había llegado con sus cerámicas. Ambas eran, en ese momento, un nu
 de piernas y brazos desnudos y de cabellos rizados, de nogal y de oro,
 respectivamente.
 
---Vaya noche --susurró Galatea.
+---Vaya noche ---susurró Galatea.
 
 Eleutería se sentó en el lecho, con las piernas pegadas a su pecho. Sí, vaya
 noche. La había sacado a bailar una chica justo en el momento en el que ella se
@@ -230,7 +231,7 @@ labios a Galatea y la besó para robársela. La rubia forastera, a su vez, le
 escondió una en el escote a Eleutería y se la robó con los labios. Arístides se
 llevó las manos a la cabeza.
 
---Ya, ya veo que no perdéis el tiempo.
+---Ya, ya veo que no perdéis el tiempo.
 
 Y huyó de la escena riéndose, de vuelta adonde estaban sus amigos. Eleutería se
 sonrió al recordar todo esto y luego las caricias, los besos, la caminata
@@ -244,7 +245,7 @@ rieron. "Vaya noche", repitieron al unísono. Galatea extendió sus dedos hacia 
 rodilla desnuda de Eleutería y jugó con el contorno de un lunar que encontró en
 ella.
 
---Eres bonita, pero te vi triste anoche. Con tristeza de amor te vi... Ya no la
+---Eres bonita, pero te vi triste anoche. Con tristeza de amor te vi... Ya no la
 tienes.
 
 Eleutería se sonrió. Acarició los pelos desordenadísimos de Galatea y revisó una
@@ -262,10 +263,10 @@ junto a unos trozos de cordero que habían sido quemados con una pequeña vara
 carbonizada que yacía a un lado. Se sonrió y besó en la mejilla a su hermano
 diciéndole, al oído:
 
---Gracias.
+---Gracias.
 
---Los asuntos de amor son serios. Veo que Eros ha sido generoso --le susurró al
-oído, discretamente de vuelta.
+---Los asuntos de amor son serios. Veo que Eros ha sido generoso ---le susurró
+al oído, discretamente de vuelta.
 
 Se sentaron los tres a ver el mar. Galatea se apoyó en el hombro de su amante,
 mientras Eleutería le cogía a ella el muslo. Arístides se puso a tocar una lira

@@ -5,37 +5,37 @@ author = 'Ariadna'
 tags = ['artículo', 'lingüística']
 +++
 
-A decir verdad, llevo casi un mes --o más-- intentando escribir _algo_ sobre IA.
-En primer lugar, no soy buena ensayista; creo que soy mejor escribiendo ficción.
-Por otro lado, me he enfrentado durante semanas a sensaciones muy intensas, muy
-mezcladas. Algunas de ellas tienen que ver con el fenómeno en sí y otras con mi
-relación con dar una opinión al respecto. No será este un ensayo formal ni un
-artículo científico, ni tampoco creo que vaya a revolucionar el estado de la
-cuestión. Simplemente necesito escribir sobre ello.
+A decir verdad, llevo casi un mes ---o más--- intentando escribir _algo_ sobre
+IA. En primer lugar, no soy buena ensayista; creo que soy mejor escribiendo
+ficción. Por otro lado, me he enfrentado durante semanas a sensaciones muy
+intensas, muy mezcladas. Algunas de ellas tienen que ver con el fenómeno en sí y
+otras con mi relación con dar una opinión al respecto. No será este un ensayo
+formal ni un artículo científico, ni tampoco creo que vaya a revolucionar el
+estado de la cuestión. Simplemente necesito escribir sobre ello.
 
 Y esto mismo es quizás lo primero que me gustaría tocar: la necesidad humana de
-expresarse. Aunque esta se caracterice muchas veces como una necesidad --o
-bendición o maldición-- del _artista,_ esta es más bien común a todos los seres
+expresarse. Aunque esta se caracterice muchas veces como una necesidad ---o
+bendición o maldición--- del _artista_, esta es más bien común a todos los seres
 humanos. No olvidemos que Roman Jakobson atribuía la función emotiva del
 lenguaje[^1] a, justamente, al lenguaje humano. Por tanto, se la atribuía como
 capacidad a todos los emisores posibles y no exclusivamente a una subclase de
 emisores concreta ni a un género de mensaje o discurso concreto. Así pues,
 cualquier acto lingüístico que intente dar cuenta del estado de quien lo realiza
-está _orientado_ --usando la terminología del propio Jakobson-- al emisor y, por
-tanto, a la función emotiva... independientemente de que concurran otras
+está _orientado_ ---usando la terminología del propio Jakobson--- al emisor y,
+por tanto, a la función emotiva... independientemente de que concurran otras
 _orientaciones_ y, por tanto, otras de las funciones del lenguaje. Que algunos
 intentemos hacer de esa expresión también una obra de arte con mayor o menor
-éxito mediante la orientación al propio mensaje --esto es, mediante la función
-poética--, esa es otra cuestión. El ser humano no solo utiliza el lenguaje para
+éxito mediante la orientación al propio mensaje ---esto es, mediante la función
+poética---, esa es otra cuestión. El ser humano no solo utiliza el lenguaje para
 dar información sobre el mundo que lo rodea, sino para bastante más... incluso
 para _hacer_ mediante el lenguaje, como bien enseñaba John L. Austin, padre de
-la pragmática lingüística.[^2]
+la pragmática lingüística[^2].
 
 ¿Qué hace que una persona esté, como he dicho, más de un mes "dándole vueltas" a
 un texto, con ataques de nervios incluidos en más de alguna ocasión?
 Evidentemente la necesidad de _decir_ algo sobre algo que _le importa_ por algún
 motivo, incluso sin importar cuánta gente vaya a leerle el texto, y de un modo
-que _la represente._ Creo que es una de esas características que nos hacen
+que _la represente_. Creo que es una de esas características que nos hacen
 humanos. Nos expresamos y nos relacionamos a través del lenguaje con los demás y
 con el conjunto de la sociedad, incluso a través del tiempo: leer a Aristóteles,
 por ejemplo, es continuar una conversación que ha durado milenios. Isaac Asimov
@@ -50,9 +50,9 @@ Siendo honesta, no soy una detractora absoluta de los modelos de IA comerciales.
 En primer lugar, tenemos el gran problema de la definición de qué es una IA.
 Hace un par de décadas, en el lenguaje coloquial, el término se utilizaba más
 frecuentemente para los algoritmos que utilizan los videojuegos para simular un
-contrincante. Sin embargo, si consideramos la _tecnología,_ quizás la definición
+contrincante. Sin embargo, si consideramos la _tecnología_, quizás la definición
 de IA es cualquier sistema capaz de procesar datos que no conoce de antemano
-mediante un sistema deductivo tras haber sido entrenado con un modelo _general._
+mediante un sistema deductivo tras haber sido entrenado con un modelo _general_.
 En esa definición tendríamos que incluir tecnologías que nadie en su sano juicio
 consideraría perjudiciales, en buena medida por lo invisibles que son. Por
 ejemplo, los programas informáticos de edición audiovisual han incorporado "IA"
@@ -60,7 +60,7 @@ para tomar decisiones desde hace décadas para alinear píxeles, aplicar suaviza
 de bordes (_anti-aliasing_) o crear máscaras de recorte para separar un sujeto
 del fondo de la imagen o vídeo, como también para asistir en otras funciones. En
 aplicaciones de navegación por GPS también se aplican técnicas de aprendizaje
-automatizado (_machine learning,_ ML) para ofrecer rutas más óptimas a lo largo
+automatizado (_machine learning_, ML) para ofrecer rutas más óptimas a lo largo
 de la jornada según el estado del tráfico de la zona por la que se transita. Es
 por esta razón que nadie duda ni de la utilidad ni de la conveniencia de esos
 "pequeños" algoritmos de IA que, día a día, permiten que el software que
@@ -90,7 +90,7 @@ cuestiones espirituales. Con los modelos extensos de lenguaje (LLM, texto) o
 modelos de difusión latente (LDM, imágenes) la tentación se asemeja a aquella de
 la que advertían alquimistas y hermetistas de siglos muy pasados ante el poder
 de lo oculto: la de querer llegar a ser dioses sin caminar el arduo camino de la
-gnosis.[^3] Ahora tenemos a solo un _prompt_ de distancia la aparente
+gnosis[^3]. Ahora tenemos a solo un _prompt_ de distancia la aparente
 posibilidad de crear lo que queramos, _tokens_ mediante. Por supuesto, aquí he
 de hacer notar la obviedad de que ya estamos en la fase de diferenciación de
 quién puede hacer realmente lo que quiere y quién no según cuántos _tokens_
@@ -108,14 +108,14 @@ texto, traducciones y proponer borradores que no están mal y que, en un futuro,
 seguramente sean mejores que hoy en día. Sí, los LLM son capaces de generar
 resultados muy interesantes, pero, eso sí, sin criterio que los gobierne ni
 gusto estético ninguno y siempre de un modo que es estadísticamente plausible,
-que es consecuencia del sistema de "pesos" y de que --quizás esto sorprenda--
+que es consecuencia del sistema de "pesos" y de que ---quizás esto sorprenda---
 **no tenemos en lingüística una teoría representacional del significado como
-contenido mental o cognitivo.** Solo tenemos una teoría relacional --derivada de
-De Saussure[^7]-- que es la que se usa para desarrollar taxonomías de
+contenido mental o cognitivo.** Solo tenemos una teoría relacional ---derivada
+de De Saussure[^7]--- que es la que se usa para desarrollar taxonomías de
 entrenamiento y el modelaje lógico-formal mediante lógica proposicional (por
 ejemplo, mediante cálculo lambda en modelos como _Glue Semantics_). Ante la
 pregunta de qué significa el sustantivo _casa_ podemos dar una definición de
-diccionario que, por ser una observación _a posteriori,_ siempre va a quedarse
+diccionario que, por ser una observación _a posteriori_, siempre va a quedarse
 corta ante innovaciones y los márgenes difusos de aplicación que tiene una
 palabra. Si estamos en lingüística formal podemos también modelar el significado
 como una lista interminable de rasgos
@@ -134,8 +134,8 @@ paso con soluciones muy _ad hoc_ según el trabajo científico que estemos
 realizando. Como consecuencia, es por esto mismo que con lenguajes formales
 cerrados y _predefinidos_ como lo son lenguajes de programación informática los
 modelos brillan en sus resultados, mientras que son capaces de cumplir un mínimo
-de corrección y adecuación para generar textos en lenguaje verbal humano --útil
-parcialmente para textos formulaicos--, pero sin creatividad lingüística
+de corrección y adecuación para generar textos en lenguaje verbal humano ---útil
+parcialmente para textos formulaicos---, pero sin creatividad lingüística
 ninguna.
 
 Con la generación de imágenes mediante LDM sucede algo similar, aunque
@@ -151,7 +151,7 @@ Ha sido inevitable.
 Mi miedo es que nos olvidemos de qué es ser humanos, porque llevamos demasiado
 tiempo menospreciando la creatividad inherente a nuestra naturaleza y esperando
 a que _otros_ la "gestionen" por nosotros. Estamos, en primer lugar, _demasiado
-ocupados,_ aunque evidentemente en nada edificante; ni siquiera muchos trabajos
+ocupados_, aunque evidentemente en nada edificante; ni siquiera muchos trabajos
 tienen ya nada de dignificador o edificante, sino que solo son un sinsentido
 inhumano que trocan nihilismo por un mal sueldo con el que apenas poder
 sobrevivir... Todo en nombre de la sacrosanta "producción". De hecho, muchas
@@ -174,7 +174,7 @@ etiqueta, ya sean grandes o pequeños, conocidos o desconocidos, o millonarios o
 en bancarrota. De hecho, creo que el actual panorama con los modelos de IA
 refuerza ese mito de la "clase artística" por dos vías. Primero, mediante la
 promesa de que los modelos permiten que cualquiera pueda crear algo y "ser
-artista", aunque, en realidad, no haya una gota de alma suya en lo generado.[^5]
+artista", aunque, en realidad, no haya una gota de alma suya en lo generado[^5].
 Esto vende una ilusión de "democratización", sujeta, en realidad, a las
 condiciones draconianas de las plataformas. Por otro lado, también conduce a los
 contrarios a la proliferación de modelos de IA a considerarse a sí mismos
@@ -185,7 +185,7 @@ desanima a quienes tienen ganas de crear algo.
 _Todos_ somos creativos. Somos creativos individualmente, pero también en
 sociedad. Cuando vivía en Catalunya a mí me encantaba ver _els castells_ porque
 son una demostración de arte efímero con técnica colectiva, también incluyendo
-en ella a la banda de música de _la colla._ Hay un placer enorme y un
+en ella a la banda de música de _la colla_. Hay un placer enorme y un
 aprendizaje muy bonito en _hacer cosas_ y en pedir ayuda a alguien que sabe
 hacerlas mejor porque tiene _su_ criterio (¡contratad a una lingüista, por
 ejemplo!). Al final el ser humano crea acompañado por todas las experiencias que
@@ -201,12 +201,12 @@ musicales con lenguaje propio... ¡Yo qué sé! Si celebramos la diversidad de l
 experiencia humana, entonces entendemos que todos podemos llevar esa vida a
 aquello que creamos con nuestras manos metafóricas del esfuerzo creativo. Como
 enseña la lingüística, _todos_ los emisores poseemos la capacidad de usar la
-función emotiva y en ella siempre se asume que estamos ante un _tú,_ aunque sea
+función emotiva y en ella siempre se asume que estamos ante un _tú_, aunque sea
 uno abstracto cuyo rostro aún no conozcamos, si me perdonáis lo deleuziano.
 
 Quiero un mundo donde no deje de mandar la maravillosa ingenuidad y creatividad
 del ser humano, con libertad. Las herramientas mejorarán y no me parece sensato
-censurarlas _a priori._ Sin embargo, creo que podemos mejorar nuestra relación
+censurarlas _a priori_. Sin embargo, creo que podemos mejorar nuestra relación
 con ellas para que sean un complemento y no una sustitución de nuestro poder...
 aunque me temo que eso requerirá destronar a ciertos mandamases tecnológicos que
 deberían leer de verdad a los estoicos (especialmente en lo que concierne a la
@@ -217,8 +217,8 @@ tecnológico es más bien bastante venenoso y está explotando la psique herida 
 una mayoría de la humanidad cansada por los abusos que ha recibido.
 
 Tengo miedo. Sí, miedo a que nos gane la tentación de rendirnos no ante la
-máquina, sino ante unos personajes que odian la libertad humana --aunque se
-llenen la boca nombrándola-- y la venden como la solución a unas exigencias de
+máquina, sino ante unos personajes que odian la libertad humana ---aunque se
+llenen la boca nombrándola--- y la venden como la solución a unas exigencias de
 productividad y de "marca personal" que son explotadoras e inhumanas. Al mismo
 tiempo, sé que los seres humanos somos increíbles cuando actuamos [con
 conciencia][siembra] y nos ponemos manos a la obra.
@@ -249,7 +249,7 @@ máquina puede hacer eso. Tú y yo, en cambio, sí.
 [^3]: Si alguien os dice que ha alcanzado la gnosis es que no la ha alcanzado.
 
 [^4]:
-    Coseriu, E. (1952). _Sistema, norma y habla._
+    Coseriu, E. (1952). Sistema, norma y habla.
     <https://coseriu.ch/wp-content/uploads/publications_coseriu/coseriu8.pdf>.
     Al final, soy una funcional-estructuralista rematada en lo filosófico por
     muy generativa y formalista que pueda ser en la _implementación_ de modelos.

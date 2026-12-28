@@ -18,11 +18,11 @@ muchacha que atravesaba el camino central, sola.
 La muchacha era alta y el paraguas negro que empuñaba en su mano derecha hacía
 que su figura se viese aún más estirada. El abrigo era también oscuro, de luto,
 pero, al llevarlo desabrochado, podía verse, debajo, un vestido rojo ceñido que
-le llegaba hasta las rodillas. Con cada paso, sus tacones --altos-- punzaban la
-tierra con un golpecito preciso. A veces saltaban minúsculas gotas de agua, que
-no la manchaban, tal era la destreza con la que la mujer sorteaba los charcos e,
-incluso, raíces que levantaban el pavimento. Colgado de su hombro izquierdo
-llevaba aferrado un bolso negro, pequeño.
+le llegaba hasta las rodillas. Con cada paso, sus tacones ---altos--- punzaban
+la tierra con un golpecito preciso. A veces saltaban minúsculas gotas de agua,
+que no la manchaban, tal era la destreza con la que la mujer sorteaba los
+charcos e, incluso, raíces que levantaban el pavimento. Colgado de su hombro
+izquierdo llevaba aferrado un bolso negro, pequeño.
 
 El vaho salía de su nariz afilada como el de una pantera que se dirige con
 cierto enfado a la ubicación de su presa. La tez blanca no ayudaba a esconder
@@ -45,7 +45,7 @@ Suspiró. Sus manos comenzaron a temblar y, por consiguiente, así comenzaba a
 temblar también su paraguas. La respiración, más agitada. La mirada, más
 punzante. Los labios pintados de carmín se arquearon.
 
---Así que moriste hace dos años, papá... y nadie se atrevió a avisarme.
+---Así que moriste hace dos años, papá... y nadie se atrevió a avisarme.
 
 Ciertamente, se enteró por una búsqueda fortuita por internet.
 
@@ -58,7 +58,7 @@ Decidió que se acostumbraría, aunque allí se quedara su trasero pegado.
 
 Cruzó las piernas, dejando al descubierto las pantorrillas, y dijo:
 
---En vida, tenías a todo el mundo a tus pies. ¿Quién eres ahora?
+---En vida, tenías a todo el mundo a tus pies. ¿Quién eres ahora?
 
 La brisa arreció un poco y abrazó por los hombros a la chica, pero ella se
 sacudió la sensación con la mano que le quedaba libre del paraguas. Con lentitud
@@ -68,22 +68,22 @@ dificultad sobre el canto de la lápida.
 
 Ella continuó:
 
---Nadie. No eres nadie.
+---Nadie. No eres nadie.
 
 La sombra no contestó. Se sentó, como cabizbaja, en la esquina opuesta de la
 tumba. Parecía mirarla a ella, pero sus facciones no eran fáciles de distinguir,
 mucho menos con la oscuridad del cielo.
 
---¿Ahora me pides perdón? --espetó la muchacha, con voz quebrada--. ¿Ahora? ¿Un
-poco tarde, no?
+---¿Ahora me pides perdón? ---espetó la muchacha, con voz quebrada---. ¿Ahora?
+¿Un poco tarde, no?
 
 Hundieron ambos sus respectivas miradas al suelo. Ella recordó demasiadas cosas
 y sintió un nudo conocido formársele en el corazón. Quiso evitar a toda costa
 derramar más lágrimas por todos aquellos recuerdos y, levantando la cabeza al
-cielo, sin mirar a la sombra --que seguía con el rostro hundido--, comenzó a
+cielo, sin mirar a la sombra ---que seguía con el rostro hundido---, comenzó a
 decir:
 
---Se acabaron los días en los que me has dominado, en vida y tras la muerte.
+---Se acabaron los días en los que me has dominado, en vida y tras la muerte.
 Nunca me quisiste. Solo quisiste lo que yo podía significar para ti.
 
 La sombra quiso responder, con un gesto desesperado, como alargando las manos
@@ -91,7 +91,7 @@ hacia ella, pero ella ordenó que se detuviera. Un cuervo salió disparado de un
 árbol cercano, lanzando un graznido horrendo al vuelo. Aquella alma en pena
 quiso decirle que sí la quería, pero que ella tenía que entender que él...
 
---¡Basta, oh, cállate! --ordenó ella, poniéndose de pie--. Ya no tienes poder
+---¡Basta, oh, cállate! ---ordenó ella, poniéndose de pie---. Ya no tienes poder
 sobre mí.
 
 La figura tenue pareció estremecerse y hacerse pequeña. Tuvo miedo por primera
@@ -100,14 +100,14 @@ mando, vestida de rojo fulgurante porque el abrigo se había caído al suelo al
 levantarse ella de improviso. Vio su mirada y reconoció un brillo divino que lo
 atemorizó. ¿Cómo era esto posible?
 
---Tendrías que haberme llamado "hija" en vida --contestó la muchacha, recogiendo
-el abrigo del suelo, el cual, afortunadamente, no se había manchado--. La
-obediencia no es ley legítima. El Amor es la Ley.
+---Tendrías que haberme llamado "hija" en vida ---contestó la muchacha,
+recogiendo el abrigo del suelo, el cual, afortunadamente, no se había
+manchado---. La obediencia no es ley legítima. El Amor es la Ley.
 
 Sin rabia, sin casi emoción en sus labios y recuperando su voz aterciopelada
 llena de autoridad, continuó:
 
---Deberías haber leído menos y haber amado de verdad. Ahora ya es tarde. Serás
+---Deberías haber leído menos y haber amado de verdad. Ahora ya es tarde. Serás
 condenado a la segunda muerte, de la cual no hay regreso posible.
 
 En la silueta de aquella figura vio ella lo que quizás era una especie de

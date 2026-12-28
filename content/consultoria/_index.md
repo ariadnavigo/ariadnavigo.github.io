@@ -11,7 +11,7 @@ author = 'Ariadna'
 Como lingüista, ofrezco a empresas y particulares una amplia variedad de
 servicios de consultoría lingüística:
 
-- **Análisis y consultoría:** En este rol actúo como consultora experta en
+- **Análisis y consultoría**: En este rol actúo como consultora experta en
   lenguaje y, en particular, en diversas lenguas. Aquí se incluyen servicios
   como, por ejemplo, los siguientes: asesoramiento general sobre lengua y
   lenguaje, análisis de textos para sectores técnicos, propuestas de libros de
@@ -19,11 +19,11 @@ servicios de consultoría lingüística:
   proyectos de I+D), creación y revisión de terminología y redes semánticas
   (ontologías), trabajo de campo para proyectos historiográficos o sociales,
   etc.
-- **Corrección de textos:** Corrijo el estilo y la ortotipografía para textos de
+- **Corrección de textos**: Corrijo el estilo y la ortotipografía para textos de
   ficción, no-ficción, administrativos, de publicidad, manuales técnicos, etc.
-- **Traducción:** Ofrezco traducciones en pares lingüísticos que incluyen el
+- **Traducción**: Ofrezco traducciones en pares lingüísticos que incluyen el
   español, el inglés y el catalán, además de otras posibilidades para otras
-  lenguas europeas. _No se ofrecen traducciones juradas._
+  lenguas europeas. _No se ofrecen traducciones juradas_.
 
 En cada encargo o proyecto procuro acompañaros mucho más allá de simplemente
 entregaros un resultado al final de mi actuación. Durante el desarrollo del

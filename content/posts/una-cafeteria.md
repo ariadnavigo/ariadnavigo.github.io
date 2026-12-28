@@ -47,9 +47,9 @@ taza en el aire.
 La escena se mantuvo así por lo menos diez minutos más. Pasado ese tiempo, la
 clienta se levantó y llevó la taza vacía a la barra. La barista se sonrió.
 
---Gracias --le dijo.
+---Gracias ---le dijo.
 
---No, a ti --le contestó la clienta, amablemente.
+---No, a ti ---le contestó la clienta, amablemente.
 
 La barista guardó en el lavavajillas la taza, la cuchara y la bandejita de
 madera. Tomó en sus manos el trapo para limpiar la mesa que había dejado libre
@@ -57,7 +57,7 @@ la chica, pero se detuvo. Siguió con su mirada el caminar de la clienta, que se
 dirigía al lavabo. Sus pasos eran casi militares en precisión. Toc, toc, toc,
 toc, toc...
 
-La clienta abrió la puerta --corrediza-- que daba al pequeño vestíbulo del
+La clienta abrió la puerta ---corrediza--- que daba al pequeño vestíbulo del
 lavabo. Este era un espacio oscuro con un espejo en que no se veía nada. Para
 entrar en él, había que abrir otra puerta corrediza. El lavabo era
 desproporcionadamente grande, también de azulejos oscuros. La chica entró, cerró
@@ -65,8 +65,8 @@ la puerta con pestillo y, en vez de dirigirse a hacer lo que es propio en un
 lugar así, se apoyó en la pared, se dejó caer un poco y lanzó un suspiro.
 
 En su mente se sucedieron imágenes de la novela, pero con ella ocupando el lugar
-de la malhadada protagonista. La novela, al parecer --según había leído hasta
-entonces--, trataba de una chica holandesa bastante neurótica que vivía en la
+de la malhadada protagonista. La novela, al parecer ---según había leído hasta
+entonces---, trataba de una chica holandesa bastante neurótica que vivía en la
 casa de su difunta madre prácticamente aislada del mundo y que acababa besándose
 apasionadamente con la novia de su hermano, el cual le había encargado a la
 protagonista que acogiera a aquella. La escena del beso era casi violenta por
@@ -74,7 +74,7 @@ desgarradora... o, al menos, así lo estaba sintiendo al leerla. Miró en la
 dirección donde se ubicaba la barra, aunque no pudiera verla dentro del lavabo,
 y suspiró. Se sintió sola, muy sola. Se palpó los labios.
 
-Habían sido años muy complicados --volvió a suspirar--. Se hundió un poco más,
+Habían sido años muy complicados ---volvió a suspirar---. Se hundió un poco más,
 hasta llegar a una posición incómoda. Se levantó. Se llevó la mano al corazón y
 recordó muchas cosas. Le dolió, punzantemente, el bajo vientre. Sola. Se miró en
 el espejo, se vio triste y, para fingir, tiró de la cadena del váter.
@@ -107,16 +107,16 @@ La clienta se colocó un abrigo negro que llevaba, se puso al hombro su mochila,
 con el libro dentro, y se dispuso a salir... En el camino, tropezó con una de
 las sillas, exclamando.
 
---¿Estás bien? --le preguntó la barista, saliendo rápidamente de la barra.
+---¿Estás bien? ---le preguntó la barista, saliendo rápidamente de la barra.
 
---Sí, sí, no te preocupes.
+---Sí, sí, no te preocupes.
 
---¿Seguro?
+---¿Seguro?
 
---Sí, no ha sido nada. ¡Hasta mañana!
+---Sí, no ha sido nada. ¡Hasta mañana!
 
---Vale, de acuerdo... ¡Hasta mañana! --se despidió la barista, sosteniéndole la
-puerta de cristal a la clienta.
+---Vale, de acuerdo... ¡Hasta mañana! ---se despidió la barista, sosteniéndole
+la puerta de cristal a la clienta.
 
 La barista vigiló cómo se alejaba la chica por la plaza mayor de la ciudad.
 Cuando la perdió de vista, suspiró, consultó su reloj de pulsera y, aunque

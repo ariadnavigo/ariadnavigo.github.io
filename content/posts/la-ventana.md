@@ -40,7 +40,7 @@ Se acomodó nuevamente. Comenzó a hilar un pensamiento desde una semilla. Incli
 la cabeza ligeramente hacia su hombro izquierdo y volvió a beber un sorbo de su
 café.
 
---Se acabó --se dijo en voz alta.
+---Se acabó ---se dijo en voz alta.
 
 La lluvia continuó del mismo modo que llevaba cayendo desde hace varios días y,
 según el pronóstico meteorológico, así seguiría cayendo unos cuantos días más.
@@ -61,7 +61,7 @@ un instante en las flores de color violeta impresas sobre la cubierta de fondo
 blanco. La abrió en la última página escrita y la primera en blanco. Leyó la
 última frase, que había grabado en trazo duro, casi doloroso:
 
---Siento que mi corazón yace apagado en cenizas blancas.
+---Siento que mi corazón yace apagado en cenizas blancas.
 
 La tachó. Tachó también lo demás que venía antes. Inmediatamente, dirigió la
 punta de su bolígrafo a la página en blanco y comenzó a escribir. Su trazo era
@@ -84,7 +84,7 @@ se trataba. Sin embargo, no iba a dejar que esas gotas la distrajeran. Es que
 había pasado tiempo. Había pasado tiempo y ella no se había parado a escribir
 sobre _todo aquello_ nunca hasta ahora. Había escrito ensayos, había dado
 lecciones de filosofía en charlas y había, incluso, escrito poesía, pero nunca
-había mirado de frente _todo aquello._ Las gotas comenzaron a turbarse, a
+había mirado de frente _todo aquello_. Las gotas comenzaron a turbarse, a
 volverse casi gelatinosas. Ella sudaba y necesitó desnudarse entera porque su
 piel ya no soportaba el contacto con la seda del camisón.
 

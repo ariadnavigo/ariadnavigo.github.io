@@ -12,7 +12,7 @@ mostraba un calendario y una ventana con una aplicación para tomar notas. Leyó
 un par de ellas de prisa, porque ya sabía qué era lo que decían y ya sabía que
 ninguna de ellas era muy esperanzadora.
 
---Esto no hay quien lo remonte --se dijo, reclinándose en la silla del
+---Esto no hay quien lo remonte ---se dijo, reclinándose en la silla del
 escritorio.
 
 La chica buscó la taza de café, a su derecha, y la encontró vacía. ¿Ya se lo
@@ -29,7 +29,7 @@ todo estaba teñido del color de la emoción y la ilusión. María leyó sus pro
 palabras, esbozó una sonrisa de sus labios secos y cuarteados, y su boca se
 dobló en una mueca como cuando una escucha un mal chiste.
 
---Y todo el negocio se ha quedado en nada. Y ahora el alquiler, la cuota de
+---Y todo el negocio se ha quedado en nada. Y ahora el alquiler, la cuota de
 autónomos, los gastos... ¿Cómo voy a hacer?
 
 Poco a poco, un aroma suave, como a naranja confitada y chocolate, pero también
@@ -66,24 +66,24 @@ más café en la taza vacía de su novia. El aroma invadió la habitación.
 Inmediatamente, Lucía, rubia, de piel blanca y figura fina, volvió a ponerse
 detrás de ella y comenzó a masajearle los hombros.
 
---Estás demasiado tensa --le dijo.
+---Estás demasiado tensa ---le dijo.
 
---Como para no estarlo.
+---Como para no estarlo.
 
---Anoche diste mil vueltas en la cama. ¿Por qué no te tomas la mañana libre?
+---Anoche diste mil vueltas en la cama. ¿Por qué no te tomas la mañana libre?
 
---Imposible, amor. Tengo que sacar esto adelante... Ya he perdido demasiado
+---Imposible, amor. Tengo que sacar esto adelante... Ya he perdido demasiado
 tiempo este mes...
 
---Siempre dices eso de "Tengo que sacar esto adelante". Calma.
+---Siempre dices eso de "Tengo que sacar esto adelante". Calma.
 
---Es fácil para ti decirlo. A ti te va bien como fisio. Yo, pfff... Ay, gracias,
-creo que me has destensado todo...
+---Es fácil para ti decirlo. A ti te va bien como fisio. Yo, pfff... Ay,
+gracias, creo que me has destensado todo...
 
---Tu sector no es fácil.
+---Tu sector no es fácil.
 
---Pues yo siento que estoy desperdiciando mi vida, que soy una perezosa y que he
-hecho todo mal.
+---Pues yo siento que estoy desperdiciando mi vida, que soy una perezosa y que
+he hecho todo mal.
 
 Lucía fijó sus ojazos grises en los huidizos de María. Conocía adónde iba a
 parar María cuando bajaba los brazos de esa manera. Aun así, la había observado
@@ -92,7 +92,7 @@ probando mil ideas... La adoraba. No quería que se consumiera bajo la opresión
 de la impaciencia y la incertidumbre, no otra vez. Entonces, simplemente, le
 dijo:
 
---Dame un beso, venga.
+---Dame un beso, venga.
 
 La castaña, sentada, y la rubia, inclinándose, se dieron un beso, uno de esos
 que, llenos de pasión, también llevan la certeza de una relación larga. La rubia
@@ -101,14 +101,14 @@ el rostro cansado de la pobre María se quebró en uno de aspecto más bien tris
 Lucía pudo ver que en aquellos labios secos se querían formar palabras duras y
 desconsoladas, pero que, al final, resultaron en la siguiente frase parca:
 
---¿Y si lo dejo?
+---¿Y si lo dejo?
 
---No pienses en eso ahora. Corazón, te puedo ayudar. Tú sigue, de verdad. Es lo
+---No pienses en eso ahora. Corazón, te puedo ayudar. Tú sigue, de verdad. Es lo
 tuyo.
 
---Pero también tienes gastos, amor: tu local, el alquiler de la casa, todo...
+---Pero también tienes gastos, amor: tu local, el alquiler de la casa, todo...
 
---Hoy yo por ti y mañana tú por mí, como hemos hecho mil veces ya. ¿No te
+---Hoy yo por ti y mañana tú por mí, como hemos hecho mil veces ya. ¿No te
 acuerdas? Somos un equipo. Estoy orgullosa de ti: lo estás intentando.
 
 La mirada de María se calmó. Le dirigió una sonrisa demasiado insegura a su
@@ -125,11 +125,11 @@ pelo en una nuca y otra mano, un antebrazo que no le pertenecía.
 
 Se separaron mirándose y, entonces, María dijo:
 
---No te has traído taza.
+---No te has traído taza.
 
---Ay, cierto. Voy a buscar una...
+---Ay, cierto. Voy a buscar una...
 
---Nah, compartimos. Luego vas a por una.
+---Nah, compartimos. Luego vas a por una.
 
 Alcanzaron entre las dos la taza y la jarra de encima de la mesa, sin levantarse
 mucho, y María le pasó la taza roja a Lucía para que bebiera primero. Así, ambas
