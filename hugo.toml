@@ -17,8 +17,6 @@ theme = "dark"
 palette = "dracula"
 showPostsSummary = true
 author = "Ariadna Vigo"
-subtitle = "Relatos y otros textos de la lingüista Ariadna Vigo"
-keywords = "lingüista, correcciones, consultoría, lenguas, narrativa, poesía, ensayo"
 
 [languages]
 [languages.es]
